@@ -20,7 +20,7 @@
   <li>🎓 Pursuing an <b>M.Tech in Artificial Intelligence</b>, after a B.Tech in AI &amp; Data Science</li>
 </ul>
 
-<h2>🚀 Featured AI project</h2>
+<h2>🚀 Featured projects</h2>
 
 <h3>🔎 <a href="https://github.com/Daminiritgithub/p2p-audit-agent">P2P Audit Agent</a></h3>
 
@@ -30,6 +30,16 @@
 
 <p align="center">
   <a href="https://github.com/Daminiritgithub/p2p-audit-agent"><img width="85%" alt="P2P Audit Agent showing seven exceptions and the policy each one breaks" src="https://raw.githubusercontent.com/Daminiritgithub/p2p-audit-agent/main/docs/screenshot.png" /></a>
+</p>
+
+<h3>⚡ <a href="https://github.com/Daminiritgithub/job-agent">Job Agent</a></h3>
+
+<p>Finds jobs, scores each one with clear reasons, and prepares a resume checked against confirmed facts. A person approves every application. It runs on a schedule in the cloud, within free plans.</p>
+
+<p><code>Python</code> <code>TypeScript</code> <code>React</code> <code>Cloudflare Workers</code> <code>SQLite</code> <code>GitHub Actions</code> <code>Gmail API</code></p>
+
+<p align="center">
+  <a href="https://github.com/Daminiritgithub/job-agent"><img width="85%" alt="Job Agent home page showing the best job, its score and the next step" src="https://raw.githubusercontent.com/Daminiritgithub/job-agent/main/docs/images/home.png" /></a>
 </p>
 
 <h2>🧩 More projects</h2>
